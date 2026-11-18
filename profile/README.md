@@ -39,6 +39,10 @@
 
 ### Connect your AI assistant
 
+**Claude:** add the [AppPage.net plugin from the Claude directory](https://claude.ai/directory/apppage-net) in one click.
+
+**Claude Code** and other MCP clients:
+
 ```bash
 claude mcp add --transport http apppage https://apppage.net/mcp
 ```
