@@ -27,6 +27,7 @@
 | Project | |
 |---|---|
 | **[app-ads-txt-validator](https://github.com/apppage-net/app-ads-txt-validator)** | Check app-ads.txt the way AdMob and other ad networks read it. CLI (`npx app-ads-txt-validator example.com`), Node library and GitHub Action. [![npm](https://img.shields.io/npm/v/app-ads-txt-validator)](https://www.npmjs.com/package/app-ads-txt-validator) |
+| **[aso-skills](https://github.com/apppage-net/aso-skills)** | 20 agent skills for App Store Optimization and app launch: audits, keyword ranks, metadata checks, competitors, reviews, data safety, privacy policy, account deletion and app-ads.txt. For Claude Code, Codex, Cursor and Gemini CLI (`npx skills add apppage-net/aso-skills`), running on the AppPage.net MCP server. |
 | **[apppage-mcp](https://github.com/apppage-net/apppage-mcp)** | Remote MCP server: Google Play and App Store search, details, reviews, privacy labels and charts, plus tools to build app websites. Works with Claude, ChatGPT, Cursor and VS Code. |
 
 ### What AppPage.net does
@@ -46,6 +47,8 @@
 ```bash
 claude mcp add --transport http apppage https://apppage.net/mcp
 ```
+
+Agent skills on top of it: [apppage-net/aso-skills](https://github.com/apppage-net/aso-skills).
 
 Listed on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=net.apppage) as `net.apppage/app-data`.
 
