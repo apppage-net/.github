@@ -42,6 +42,8 @@
 
 **Claude:** add the [AppPage.net plugin from the Claude directory](https://claude.ai/directory/apppage-net) in one click.
 
+**ChatGPT:** connect the [AppPage.net plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afc829ae1a8819198b8ce5f13504ddc) in one click.
+
 **Claude Code** and other MCP clients:
 
 ```bash
